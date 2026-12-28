@@ -20,20 +20,21 @@ A healthcare facility quality benchmarking dashboard built with Next.js and Type
 - [ ] Paginated facility table
 - [ ] Filters for year, region and program, stored in the URL so views are shareable
 - [ ] Trend and comparison charts
-- [ ] Unit and component tests
+- [x] Jest and React Testing Library set up, with first unit and component tests
+- [ ] Tests for the dashboard features
 - [ ] Performance and accessibility pass, then deployment
 
 Tick each box as the feature lands.
 
 ## Tech stack
 
-| Area      | Tools                                                              |
-| --------- | ------------------------------------------------------------------ |
-| Framework | Next.js (App Router), React, TypeScript (strict mode)              |
-| Styling   | Tailwind CSS                                                       |
-| Quality   | ESLint, Prettier                                                   |
-| CI        | GitHub Actions: format check, lint, type check, test, build        |
-| Planned   | Jest and React Testing Library, a charting library, TanStack Query |
+| Area      | Tools                                                       |
+| --------- | ----------------------------------------------------------- |
+| Framework | Next.js (App Router), React, TypeScript (strict mode)       |
+| Styling   | Tailwind CSS                                                |
+| Quality   | ESLint, Prettier, Jest, React Testing Library               |
+| CI        | GitHub Actions: format check, lint, type check, test, build |
+| Planned   | A charting library, TanStack Query                          |
 
 ## Getting started
 
@@ -76,8 +77,9 @@ Copy `.env.example` to `.env.local` and fill in the values. Never commit `.env.l
 | `npm run start`        | Run the production build                                       |
 | `npm run lint`         | Run ESLint                                                     |
 | `npm run typecheck`    | Generate Next.js route types, then run the TypeScript compiler |
-| `npm test`             | Run the test suite (once Jest is set up)                       |
+| `npm test`             | Run the Jest test suite                                        |
 | `npm run format`       | Format all files with Prettier                                 |
+| `npm run test:watch`   | Re-run tests when files change                                 |
 | `npm run format:check` | Check formatting without changing files                        |
 
 ## Project structure
