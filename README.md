@@ -98,7 +98,7 @@ src/
 
 ## Architecture decisions
 
-Short notes on the choices behind the project. Edit these to reflect what you actually build.
+Short notes on the choices behind the project.
 
 - **Next.js instead of plain React.** The dashboard needs authentication, server-side filtering and pagination, and a typed API. Route handlers, middleware and server rendering keep the API and UI in one repository. SEO is not a factor because the app is behind a login. For a purely client-side tool, Vite and React would be a fine choice.
 - **Server-side filtering and pagination.** The table is filtered and paged on the server so the browser never needs the full dataset.
