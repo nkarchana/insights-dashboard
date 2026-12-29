@@ -8,7 +8,7 @@ A healthcare facility quality benchmarking dashboard built with Next.js and Type
 >
 > **All data is synthetic.** It is generated for this project and does not come from any real organisation or client.
 
-<!-- Add a screenshot or GIF here once the dashboard page works: ![Dashboard screenshot](docs/screenshot.png) -->
+![Dashboard screenshot](docs/screenshot.png)
 <!-- Add the live link here after deployment: **Live demo:** https://your-app.vercel.app -->
 
 ## Features
